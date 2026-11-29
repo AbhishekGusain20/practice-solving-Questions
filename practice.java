@@ -1384,3 +1384,30 @@ leftcol++;
 
     }
 }
+
+
+
+//oop concept
+//create class
+class pen{
+    String color;
+    String type;
+    //method
+    public void write() {
+        System.out.println("empty");
+    }
+    public void printcolor(){
+        System.out.println(this.color);
+        System.out.println(this.type);
+    }
+}
+public class practice{
+    public static void main(String[] args){
+//create object
+pen pen1 = new pen();
+pen1.color = "blue";
+pen1.type = "ball pen";
+pen1.printcolor();
+    }
+
+}
