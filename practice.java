@@ -1435,3 +1435,34 @@ student1.rollno = 12;
 student1.displaydetails();
     }
 }
+
+
+
+//Create a Car class with brand, color and price. Create two objects.
+class Car{
+String brand;
+String color;
+int price;
+//method 
+public void displayCarDetails(){
+    System.out.println("Brand: "+this.brand);
+    System.out.println("Colour: "+this.color);
+    System.out.println("Price: "+this.price);
+}
+}
+public class practice{
+    public static void main(String[] args){
+//create object
+Car car1 = new Car();
+car1.brand = "Maruti";
+car1.color = "Grey";
+car1.price = 500000;
+ Car car2 = new Car();
+ car2.brand = "Nexa";
+ car2.color = "Navy Blue";
+ car2.price = 1100000;
+car1.displayCarDetails();
+car2.displayCarDetails();
+
+}
+}
