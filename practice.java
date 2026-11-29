@@ -1411,3 +1411,27 @@ pen1.printcolor();
     }
 
 }
+
+
+//Create a Student class with name, age and roll number. Print all details.
+class student{
+String name;
+int age;
+int rollno;
+//method 
+public void displaydetails(){
+System.out.println("Name: "+this.name);
+System.out.println("Age: "+this.age);
+System.out.println("Roll no: "+this.rollno);
+}
+}
+public class practice{
+    public static void main(String[] args){
+//create object
+student student1 = new student();
+student1.name = "Abhishek";
+student1.age = 20;
+student1.rollno = 12;
+student1.displaydetails();
+    }
+}
