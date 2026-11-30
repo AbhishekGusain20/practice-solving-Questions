@@ -1466,3 +1466,35 @@ car2.displayCarDetails();
 
 }
 }
+
+
+
+//Create a class Rectangle with:  - length  - breadth   Create a method calculateArea() that calculates and displays the area.
+
+import java.util.Scanner;
+
+class Rectangle{
+    int length;
+    int breadth;
+    //method 
+    public void calculateArea(){
+        System.out.println("Length: "+this.length);
+        System.out.println("Breadth: "+this.breadth);
+        System.out.println("Area of Rectangle is: "+ length*breadth);
+    }
+}
+public class practice{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        //object
+        Rectangle shape = new Rectangle();
+        System.out.println("Enter Length");
+        shape.length = sc.nextInt();
+          System.out.println("Enter Breadth");
+        shape.breadth = sc.nextInt();
+
+        shape.calculateArea();
+
+    }
+}
