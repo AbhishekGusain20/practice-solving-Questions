@@ -1498,3 +1498,39 @@ public class practice{
 
     }
 }
+
+
+
+
+ //Create a class Calculator with: Two integer variables a and b.  A method add() to calculate their sum.   A method subtract() to calculate their difference.   A method multiply() to calculate their product.  Create an object and call all three methods.
+
+import java.util.Scanner;
+
+class Calculator{
+int a;
+int b;
+//method 
+public void add(){
+    System.out.println("add: "+ (a+b));
+}
+public void subtract(){
+    System.out.println("subtract: "+ (a-b));
+}
+public void multiiply(){
+    System.out.println("multiply: " + (a*b));
+}
+    }
+    public class practice{
+        public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+//object
+Calculator Number = new Calculator();
+System.out.println("enter a digit");
+Number.a = sc.nextInt();
+System.out.println("enter a digit");
+Number.b = sc.nextInt();
+Number.add();
+Number.subtract();
+Number.multiiply();
+        }
+    }
