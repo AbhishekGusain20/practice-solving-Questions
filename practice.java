@@ -1617,3 +1617,29 @@ public class practice{
         details.display();
     }
 }
+
+
+
+
+//
+class Variables{
+    int length;
+    int breadth;
+    Variables(int L, int B){
+length = L;
+breadth = B;
+    }
+    void calculateArea(){
+        System.out.println("Area is: "+(length*breadth));
+    }
+}
+public class practice{    
+public static void main(String[] args){
+//object
+Variables s1 = new Variables(87, 3);
+
+Variables s2 = new Variables(4, 2);
+s1.calculateArea();
+s2.calculateArea();
+}
+} 
