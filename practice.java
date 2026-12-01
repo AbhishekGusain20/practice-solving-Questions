@@ -1643,3 +1643,33 @@ s1.calculateArea();
 s2.calculateArea();
 }
 } 
+
+
+//
+class Constructor{
+    String Name;
+    int Salary; 
+    int id;
+Constructor(String N, int S, int ID){
+    this.Name = N;
+    this.Salary = S;
+    this.id = ID;
+}
+void displayDetails(){
+   System.out.println("Employe Name: "+ Name);
+      System.out.println("Employe Salary: "+ Salary);
+         System.out.println("Employr ID: "+ id);
+
+}
+}
+class practice{
+  public static void main(String[] args){
+        //object
+    Constructor p1 = new Constructor("doremon", 2000000, 69);
+   
+    Constructor p2 = new Constructor("nobita", 500000, 96); 
+   
+    p1.displayDetails();
+    p2.displayDetails();
+    }
+}
