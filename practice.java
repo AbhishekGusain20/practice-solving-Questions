@@ -1591,3 +1591,29 @@ owner.checkBalance();
 
         }
     }
+
+//constructor
+class Studenet{
+    String name;
+    int rollNo;
+    int marks;
+    //parameterized constructor
+    Studenet(String n, int r, int m){
+        name = n;
+        rollNo = r;
+        marks = m;
+       
+    }
+     public void display(){
+            System.out.println("Name: "+name);
+            System.out.println("Roll No.: "+rollNo);
+            System.out.println("marks: "+ marks);
+        }
+}
+public class practice{
+    public static void main(String[] args){
+        //object
+        Studenet details = new Studenet("Abhishek", 12, 33);
+        details.display();
+    }
+}
