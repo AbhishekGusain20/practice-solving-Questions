@@ -1534,3 +1534,60 @@ Number.subtract();
 Number.multiiply();
         }
     }
+
+
+  //Bank Account 
+import java.util.Scanner;
+    class BankAcount{
+String accountHolder;
+int balance;
+//method 
+//deposit
+public void deposit(int amount){
+balance = balance + amount;
+System.out.println(amount);
+}
+//withdrawl
+public void withdraw(int amount){
+   if(amount<= balance){
+    balance = balance-amount;
+    System.out.println(amount);
+   } else {
+    System.out.println("insufficient balance");
+   }
+
+   }
+//displayBalance
+public void displayBalance(){
+    System.out.println("total Balance is: "+this.balance);
+}
+//checkBalance
+public void checkBalance(){
+    if(balance<1000){
+        System.out.println("Low Balance");
+    }else {
+        System.out.println("Good balance");
+    }
+}
+
+    }
+    public class practice{
+        public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+//object
+BankAcount owner = new BankAcount();
+System.out.println("enter name");
+owner.accountHolder = sc.nextLine();
+System.out.println("Enter balance");
+owner.balance = sc.nextInt();
+System.out.println("Enter deposit amount");
+int depositAmount = sc.nextInt();
+owner.deposit(depositAmount);
+System.out.println("Enter withdrawl amount");
+int withdrawAmount = sc.nextInt();
+owner.withdraw(withdrawAmount);
+owner.displayBalance();
+owner.checkBalance();
+
+        }
+    }
