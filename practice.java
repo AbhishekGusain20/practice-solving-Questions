@@ -1673,3 +1673,42 @@ class practice{
     p2.displayDetails();
     }
 }
+
+
+ //Constructor question
+ class Book{
+    String BookName;
+    String Author;
+    int Price;
+    Book(){
+        this.BookName = "Shinchan";
+        this.Author = "AVI";
+        this.Price = 200;
+    }
+    Book(String B, String A){
+         this.BookName = B;
+         this.Author = A;
+    }
+    Book(String B, String A, int P){
+ this.BookName = B;
+this.Author = A;
+ this.Price = P;
+    }
+ //method
+ public void displayDetails(){
+    System.out.println("Book Name: "+ BookName);
+    System.out.println("Author: "+ Author);
+    System.out.println("Price: "+ Price);
+ }
+ 
+}
+ public class practice{
+    public static void main(String[] args){
+        Book s1 = new Book();
+        Book s2 = new Book("Doremon", "Avi");
+        Book s3 = new Book("OGGY", "Cockroach", 300);
+s1.displayDetails();
+s2.displayDetails();
+s3.displayDetails();
+    }
+ }   
