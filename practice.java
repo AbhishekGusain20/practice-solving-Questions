@@ -1675,7 +1675,7 @@ class practice{
 }
 
 
- //Constructor question
+ //Constructor overloading
  class Book{
     String BookName;
     String Author;
