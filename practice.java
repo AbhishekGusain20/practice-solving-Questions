@@ -1740,3 +1740,30 @@ s1.displayPerson();
 s1.displayStudent();
     }
 }
+
+
+//multilevel inheritance
+class Animal{
+public void sound(){
+    System.out.println();
+}
+}   
+class Dog extends Animal{
+public void eat(){
+    System.out.println();
+}
+} 
+class Puppy extends Dog{
+public void baby(){
+    System.out.println();
+}
+}
+public class practice{
+    public static void main(String[] args){
+        //object
+        Puppy s1 = new Puppy();
+        s1.sound();
+        s1.eat();
+        s1.baby();
+    }
+}
