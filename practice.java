@@ -1712,3 +1712,31 @@ s2.displayDetails();
 s3.displayDetails();
     }
  }   
+
+
+//inheritance
+class Person{
+    String Name;
+    int Age;
+    public void displayPerson(){
+        System.out.println("Name: "+Name);
+          System.out.println("Age: "+Age);
+    }
+}
+class Student extends Person{
+int RollNo;
+public void displayStudent(){
+    System.out.println("Roll No.: "+RollNo);
+}
+}
+public class practice{
+    public static void main(String[] args){
+//object
+Student s1 = new Student();
+s1.Name = "Arav";
+s1.Age = 19;
+s1.RollNo = 22;
+s1.displayPerson();
+s1.displayStudent();
+    }
+}
