@@ -1841,3 +1841,24 @@ b2.display();
 b3.display();
     }
 }
+
+  //Single inheritance
+    class Animal{
+public void eat(){
+    System.out.println("Animal is eating");
+}
+    }
+class Dog extends Animal{
+    void bark(){
+        System.out.println("Dog is Barking");
+    }
+}    
+public class practice{
+    public static void main(String[] args){
+        //object
+    Dog d = new Dog();    
+    d.eat();
+    d.bark();
+    }
+}
+
