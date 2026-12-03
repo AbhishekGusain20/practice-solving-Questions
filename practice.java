@@ -1862,3 +1862,31 @@ public class practice{
     }
 }
 
+//Hierarchical inheritance
+class Vehicle{
+void start(){
+System.out.println("Engine Starts");
+}
+}  
+class Car extends Vehicle{
+    void drive(){
+System.out.println("Driving a Car");
+    }
+}  
+class Bike extends Vehicle{
+    void ride(){
+System.out.println("Riding a Bike");
+    }
+}
+public class practice{
+    public static void main(String[] args){
+        //object
+    Car c = new Car();
+    Bike b = new Bike();
+    c.start();
+    c.drive();
+    b.start();
+    b.ride();
+    
+    }
+}
