@@ -1767,3 +1767,39 @@ public class practice{
         s1.baby();
     }
 }
+
+
+//copy constructor Question
+  class Student{
+    String Name;
+    int Age;
+    int RollNo;
+//constructor
+Student(String N, int A, int RN){
+    this.Name = N;
+    this.Age = A;
+    this.RollNo = RN;
+
+}
+Student(Student avi){
+    this.Name = avi.Name;
+    this.Age = avi.Age;
+    this.RollNo = avi.RollNo;
+}
+//method
+public void display(){
+    System.out.println("Name: "+Name);
+    System.out.println("Age: "+Age);
+    System.out.println("Roll No: "+RollNo);
+}
+
+  }  
+public class practice{
+    public static void main(String[] args){
+    //object    
+        Student s1 = new Student("Arav", 19, 8);
+        Student s2 = new Student(s1);
+        s1.display();
+        s2.display();
+    }
+}
