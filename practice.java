@@ -1917,4 +1917,32 @@ public class practice{
     }
 }
 
+//Runtime POlymorphism
+class Shape{
+    void draw(){
+        System.out.println("Drawing shape");
+    }
+}    
+class Circle extends Shape{
+    @Override
+    void draw(){
+System.out.println("Drawing circle");
+    }
+}
+class Rctangle extends Shape{
+    @Override
+    void draw(){
+        System.out.println("Drawng REctangle");
+    }
+}
+public class practice{
+    public static void main(String[] args){
+    //object
+    Shape s;
+     s = new Circle();
+     s.draw();
+     s = new Rctangle();
+     s.draw();    
+    }
+}
 
