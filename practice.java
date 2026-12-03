@@ -1803,3 +1803,41 @@ public class practice{
         s2.display();
     }
 }
+
+//copy constructor question
+class Book{
+    String BookName;
+    String Author;
+    int Price;
+    //parameterized constructor
+    Book(String BN, String A, int P){
+this.BookName = BN;
+this.Author = A;
+this.Price = P;
+    }
+//copy constructor
+Book(Book copy){
+    this.BookName = copy.BookName;
+    this.Author = copy.Author;
+    this.Price = copy.Price;
+
+}
+//method
+public void display(){
+    System.out.println("Book Name: "+BookName);
+    System.out.println("Author Name: "+Author);
+    System.out.println("Price: "+ Price);
+}
+
+}    
+public class practice{
+    public static void main(String[] args){
+//object
+Book b1 = new Book("Shinchan", "Arav", 200);
+Book b2 = new Book(b1);
+Book b3 = new Book(b2); 
+b1.display();
+b2.display();
+b3.display();
+    }
+}
