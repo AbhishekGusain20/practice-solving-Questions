@@ -1890,3 +1890,31 @@ public class practice{
     
     }
 }
+
+// compile time Polymorphism Question
+class Calculator{
+    int a;
+    int b; 
+    int c;
+    public void multiply(int a, int b){
+System.out.println("Multiply: "+(a*b));
+    }
+    public void multiply(int a, int b, int c){
+System.out.println("Multiply: "+(a*b*c));
+    }
+    public void multiply(double a, double b){
+System.out.println("Multiply: "+(a*b));
+    }
+}
+public class practice{
+    public static void main(String[] args){
+        //object
+    Calculator c = new Calculator();
+    
+    c.multiply(20, 2);
+    c.multiply(4,2);  
+    c.multiply(3,1.4);      
+    }
+}
+
+
