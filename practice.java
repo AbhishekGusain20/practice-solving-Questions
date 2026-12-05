@@ -1946,3 +1946,24 @@ public class practice{
     }
 }
 
+
+class Student{
+    String Name;
+    int RollNo;
+    int Marks;
+    void display(){
+        System.out.println("Name: "+ Name);
+         System.out.println("Roll No: "+ RollNo);
+         System.out.println("Marks: "+Marks);
+    }
+}
+public class practice{
+    public static void main(String[] args) {
+        //object
+        Student s1 = new Student();
+        s1.Name = "Avi";
+        s1.RollNo = 2;
+        s1.Marks = 23;
+        s1.display();
+    }
+}
