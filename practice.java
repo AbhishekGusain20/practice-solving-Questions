@@ -3,12 +3,8 @@ import java.util.Scanner;
  //reverse string 
 public class practice {
 
-
 public class practice {
-
-
     public static void reverseString(int size) {
-
         Scanner sc = new Scanner(System.in);
 
         String[] array = new String[size];
@@ -38,8 +34,6 @@ public class practice {
 
         System.out.println("Enter size:");
         int size = sc.nextInt();
-
-
         reverseString(size);
     }
 }
