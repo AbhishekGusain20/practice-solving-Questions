@@ -1961,3 +1961,29 @@ public class practice{
         s1.display();
     }
 }
+
+
+//Default constructor
+class Employee{
+    String Name;
+    int Salary;
+    int ID;
+
+    Employee() {
+        this.Name = "Abhishek";
+        this.Salary = 89000;
+        this.ID = 88;
+    }
+    void details(){
+        System.out.println("NAME: "+Name);
+         System.out.println("Salary: "+Salary);
+          System.out.println("ID: "+ID);
+    }
+    
+}
+class practice{
+    public static void main(String[] args) {
+        Employee s1 = new Employee();
+        s1.details();
+    }
+}
