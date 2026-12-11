@@ -1987,3 +1987,31 @@ class practice{
         s1.details();
     }
 }
+
+
+
+//parameterized constructor
+class Mobile{
+    String brand;
+int price;
+int ram;
+
+ Mobile(String b, int p, int r) {
+    this.brand = b;
+    this.price = p;
+    this.ram = r;
+    }
+public void display(){
+    System.out.println("BRAND: "+brand);
+    System.out.println("PRICE: "+price);
+    System.out.println("RAM: "+ram);
+}
+}
+public class practice{
+    public static void main(String[] args) {
+        Mobile s1 = new Mobile("POCO", 10000, 4);
+        Mobile s2 = new Mobile("iphone", 5000, 4);
+s1.display();
+s2.display();
+    }
+}
