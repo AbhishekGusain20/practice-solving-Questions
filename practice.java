@@ -2015,3 +2015,32 @@ s1.display();
 s2.display();
     }
 }
+
+
+
+//in c# languange
+using System;
+class Student{
+public string Name;
+public int RollNo;
+public int Marks;	
+	public void display(){
+	Console.WriteLine("Name: "+Name);
+	Console.WriteLine("Roll no: "+RollNo);
+		Console.WriteLine("Marks: "+Marks);
+	}
+}
+public class program{
+public static void Main(string[] args){
+Student s1 = new Student();
+s1.Name="Abhishek";
+s1.RollNo = 12;
+s1.Marks = 23;
+	s1.display();
+Student s2 = new Student();	
+	s2.Name="Abhishek";
+s2.RollNo = 12;
+s2.Marks = 23;
+	s2.display();
+}
+}
